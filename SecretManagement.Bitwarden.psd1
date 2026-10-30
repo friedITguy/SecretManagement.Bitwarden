@@ -1,9 +1,9 @@
 @{
     # Script module or binary module file associated with this manifest.
-    RootModule = 'SecretManagement.BitWarden.psm1'
+    RootModule = 'SecretManagement.Bitwarden.psm1'
 
     # Version number of this module.
-    ModuleVersion = '0.2.0'
+    ModuleVersion = '0.3.1'
     
     # ID used to uniquely identify this module
     GUID = '7f2e319c-6ebd-41da-bb89-37ba31728f28'
@@ -21,8 +21,8 @@
     Description = 'Microsoft.PowerShell.SecretManagement extension for Bitwarden Secrets Manager.'
     
     # Minimum version of the PowerShell engine required by this module
-    PowerShellVersion  = '5.1'
-    CompatiblePSEditions = @('Desktop','Core')
+    PowerShellVersion  = '7.6'
+    CompatiblePSEditions = @('Core')
     
     # Modules that must be imported into the global environment prior to importing this module
     RequiredModules    = @('Microsoft.PowerShell.SecretManagement')
@@ -57,7 +57,7 @@
     PrivateData       = @{
         PSData = @{
             # Tags applied to this module. These help with module discovery in online galleries.
-            Tags = 'SecretManagement', 'Secrets', 'BitWarden', 'MacOS', 'Linux', 'Windows'
+            Tags = 'SecretManagement', 'Secrets', 'Bitwarden', 'MacOS', 'Linux', 'Windows'
             # A URL to the main website for this project.
             ProjectUri = 'https://github.com/friedITguy/SecretManagement.Bitwarden'
             # A URL to the license for this module.
